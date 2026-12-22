@@ -14,8 +14,7 @@
 [data-t=light],[data-t=city]{--bg:#eef2fb;--tx:#101935;--mu:#56638a;--gl:rgba(255,255,255,.4);--bd:rgba(255,255,255,.75);--ac:#1f4fd8;--g1:#8aa4ff;--g2:#ffb0d2;--g3:#8be6e8;--g4:#c3a2ff;--g5:#eaf0ff;--g6:#f6eaff;color-scheme:light}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;min-height:100vh;font-family:Lexend,system-ui,sans-serif;font-weight:400;background:var(--bg);color:var(--tx)}
-body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 55% at 5% 0,var(--g1),transparent 70%),radial-gradient(75% 50% at 100% 30%,var(--g2),transparent 70%),radial-gradient(80% 55% at 0 75%,var(--g3),transparent 68%),radial-gradient(85% 55% at 100% 100%,var(--g4),transparent 70%),linear-gradient(160deg,var(--g5),var(--g6));background-size:150% 150%;animation:drift 26s ease-in-out infinite alternate}
-@keyframes drift{to{background-position:100% 100%}}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 55% at 5% 0,var(--g1),transparent 70%),radial-gradient(75% 50% at 100% 30%,var(--g2),transparent 70%),radial-gradient(80% 55% at 0 75%,var(--g3),transparent 68%),radial-gradient(85% 55% at 100% 100%,var(--g4),transparent 70%),linear-gradient(160deg,var(--g5),var(--g6));background-size:150% 150%;background-position:0 0}
 button{font:inherit;color:inherit;cursor:pointer}
 .g{background:var(--gl);border:1px solid var(--bd);border-radius:28px;backdrop-filter:blur(28px) saturate(1.7);-webkit-backdrop-filter:blur(28px) saturate(1.7);box-shadow:0 8px 30px -12px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
 .ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -97,7 +96,7 @@ dialog#code{width:min(520px,94vw)}
 #wash.go{animation:wash 1s ease-out}
 @keyframes wash{25%{opacity:.45}to{opacity:0}}
 .m3h{display:flex;align-items:center;gap:8px;margin-bottom:10px}.m3h b{flex:1;margin:0}
-.m3f{position:relative;border-radius:22px;overflow:hidden;background:rgba(0,0,0,.28);border:1px solid var(--bd);aspect-ratio:4/3}
+.m3f{position:relative;border-radius:22px;overflow:hidden;background:rgba(0,0,0,.28);border:1px solid var(--bd)}
 .m3f iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #m3c{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(160deg,rgba(75,43,255,.4),rgba(0,194,199,.28));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;font-size:.95rem}
 #m3c .ic{width:38px;height:38px}
@@ -105,6 +104,13 @@ dialog#code{width:min(520px,94vw)}
 .mi{font:inherit;color:inherit;cursor:pointer}.mi.sel{border-color:var(--ac);box-shadow:0 0 18px -6px var(--ac)}
 .ck{margin-left:auto;opacity:0;color:var(--ac)}.sel .ck{opacity:1}
 [data-t=city] body:before{background:linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.16)),url(bg.webp) center/cover no-repeat;animation:none}
+[hidden]{display:none!important}
+.sw.wide{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;column-gap:16px;row-gap:2px;align-items:center;padding:18px 18px;text-align:left}
+.sw.wide .ic{grid-row:1/3;width:34px;height:34px}
+#t-exp{padding-top:18px}
+.m3f{aspect-ratio:4/5;max-height:72vh}
+[data-t=city] h2{color:#0a1636;font-weight:600;text-shadow:0 1px 8px rgba(255,255,255,.75)}
+.grp{padding:2px 12px 14px;margin-top:16px}.grp>h2{margin:14px 6px 10px}.grp>.media{margin-bottom:0}
 footer{text-align:center;color:var(--mu);font-size:.72rem;margin-top:26px}
 dialog{width:min(440px,92vw);max-height:80vh;border:1px solid var(--bd);border-radius:32px;background:var(--g5);color:var(--tx);padding:18px;overflow:auto}
 dialog::backdrop{background:rgba(0,0,0,.55);backdrop-filter:blur(4px)}
@@ -131,7 +137,7 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 </style></head><body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></symbol><symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 21a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v1H5z"/><path d="M21 12h1M18.5 4.5 18 5M2 12h1M12 2v1M4.9 4.9l.7.7"/></symbol><symbol id="i-wind" viewBox="0 0 24 24"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></symbol><symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.5 5-7"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V22h16v-5"/></symbol><symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m22 8-6 4 6 4z"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="6"/></symbol><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 3v18M17 3v18M3 12h18M3 7.5h4M17 7.5h4M3 16.5h4M17 16.5h4"/></symbol><symbol id="i-radar" viewBox="0 0 24 24"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2M8 16a6 6 0 0 1 0-8M16 8a6 6 0 0 1 0 8"/><circle cx="12" cy="12" r="1.5"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol><symbol id="i-bt" viewBox="0 0 24 24"><path d="m7 7 10 10-5 5V2l5 5L7 17"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/><symbol id="i-term" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m7 10 3 2-3 2M13 15h4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></symbol><symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6M10 22h4"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></symbol><symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 0 1 10 0v6"/><path d="M5 21a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v1H5z"/><path d="M21 12h1M18.5 4.5 18 5M2 12h1M12 2v1M4.9 4.9l.7.7"/></symbol><symbol id="i-wind" viewBox="0 0 24 24"><path d="M12.8 19.6A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/><path d="M9.8 4.4A2 2 0 1 1 11 8H2"/></symbol><symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.5 5-7"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V22h16v-5"/></symbol><symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m22 8-6 4 6 4z"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="6"/></symbol><symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7 3v18M17 3v18M3 12h18M3 7.5h4M17 7.5h4M3 16.5h4M17 16.5h4"/></symbol><symbol id="i-radar" viewBox="0 0 24 24"><path d="M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2M8 16a6 6 0 0 1 0-8M16 8a6 6 0 0 1 0 8"/><circle cx="12" cy="12" r="1.5"/></symbol><symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol><symbol id="i-bt" viewBox="0 0 24 24"><path d="m7 7 10 10-5 5V2l5 5L7 17"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/><symbol id="i-term" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m7 10 3 2-3 2M13 15h4"/></symbol><symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 8-2 6-6 2 2-6z"/></symbol><symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol><symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol></svg>
 <div id="sp">
  <div id="lg"><img src="logo.webp" alt="">
   <svg viewBox="0 0 200 240" fill="none" stroke-width="3">
@@ -147,6 +153,7 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
   <div><small>Hariyana Vidya Mandir</small><br><b>Smart City Control</b></div>
   <button class="ib" id="th" title="Theme (long-press for more)"></button>
   <button class="ib" id="sm" title="Serial monitor"><svg class="ic"><use href="#i-term"/></svg></button>
+  <button class="ib" id="ib2" title="Install app"><svg class="ic"><use href="#i-dl"/></svg></button>
  </header>
 
  <section class="g" id="conn">
@@ -159,22 +166,25 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
 
  <main>
  <div class="tabp on" id="t-ctl">
-  <h2>LIGHTING</h2>
+  <div class="g grp"><h2>LIGHTING</h2>
   <div class="grid">
    <button class="g sw" data-k="SL" style="--c:#ffd34d"><svg class="ic"><use href="#i-bulb"/></svg><em>Street lights</em><small>OFF</small></button>
    <button class="g sw" data-k="BL" style="--c:#ffb04d"><svg class="ic"><use href="#i-building"/></svg><em>Building lights</em><small>OFF</small></button>
    <button class="g sw" data-k="GR" style="--c:#33e08a"><svg class="ic"><use href="#i-check"/></svg><em>Green status</em><small>OFF</small></button>
    <div class="rc"><div class="car2" id="rcar"><button class="g sw" data-k="RD" style="--c:#ff4d5e"><svg class="ic"><use href="#i-siren"/></svg><em>Red beacons</em><small>OFF</small></button><button class="g sw" id="blk" style="--c:#ff4d5e"><svg class="ic"><use href="#i-siren"/></svg><em>Red Beacon (Blink)</em><small>OFF</small></button></div><div class="dots2"><i class="on"></i><i></i></div></div>
   </div>
-  <h2>POWER</h2>
-  <div class="grid"><button class="g sw" data-k="WT" style="--c:#5ad1ff"><svg class="ic"><use href="#i-wind"/></svg><em>Wind turbine</em><small>OFF</small></button></div>
-  <h2>LIGHT SENSOR &amp; AUTO</h2>
+  </div>
+  <div class="g grp"><h2>POWER</h2>
+  <div class="grid"><button class="g sw wide" data-k="WT" style="--c:#5ad1ff"><svg class="ic"><use href="#i-wind"/></svg><em>Wind turbine</em><small>OFF</small></button></div>
+  </div>
+  <div class="g grp"><h2>LIGHT SENSOR &amp; AUTO</h2>
   <div class="g" style="padding:16px;text-align:center">
    <svg id="gauge" viewBox="0 0 140 140"><circle cx="70" cy="70" r="52" fill="none" stroke="var(--bd)" stroke-width="12"/><circle id="arc" cx="70" cy="70" r="52" fill="none" stroke="var(--ac)" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 327" transform="rotate(-90 70 70)" style="transition:.4s"/><text id="gv" x="70" y="76" text-anchor="middle">–</text></svg>
    <div id="ldr" style="color:var(--mu);font-size:.85rem">LDR</div>
   </div>
   <div class="g row" style="margin-top:10px"><div><b>Auto mode</b><small>Lights follow the LDR. Keeps running even if the phone disconnects.</small></div><button class="tg" id="auto"></button></div>
   <div class="g row" style="margin-top:10px;flex-direction:column;align-items:stretch;gap:6px"><div><b>Light threshold: <span id="tv">Automatic</span></b><small>Far left = automatic</small></div><input type="range" id="thr" min="0" max="4095" value="0"></div>
+  </div>
   <div style="display:flex;gap:10px;margin-top:14px">
    <button class="g pb sm pill" data-d="dia"><svg class="ic"><use href="#i-pulse"/></svg>Diagnostics</button>
    <button class="g pb sm pill" data-d="code"><svg class="ic"><use href="#i-code"/></svg>ESP32 code</button>
@@ -182,12 +192,13 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
  </div>
 
  <div class="tabp" id="t-scn">
-  <h2>SCENES</h2>
+  <div class="g grp"><h2>SCENES</h2>
   <div class="grid">
    <button class="g sc" data-c="SCENE:day"><svg class="ic"><use href="#i-sun"/></svg>Day</button>
    <button class="g sc" data-c="SCENE:night"><svg class="ic"><use href="#i-moon"/></svg>Night</button>
-   <div class="rc"><div class="car2" id="ecar"><button class="g sc" data-c="SCENE:eco"><svg class="ic"><use href="#i-leaf"/></svg>Eco</button><button class="g sc" id="ecb" data-c="SCENE:eco"><svg class="ic"><use href="#i-leaf"/></svg>Eco (Blink)<small>4s on · 2s off</small></button></div><div class="dots2"><i class="on"></i><i></i></div></div>
+   <div class="rc"><div class="car2" id="ecar"><button class="g sc" data-c="SCENE:eco"><svg class="ic"><use href="#i-leaf"/></svg>Eco</button><button class="g sc" id="ecb" data-c="SCENE:eco"><svg class="ic"><use href="#i-leaf"/></svg>Eco (Blink)<small>1s on · 1s off</small></button></div><div class="dots2"><i class="on"></i><i></i></div></div>
    <button class="g sc" data-c="SCENE:show"><svg class="ic"><use href="#i-spark"/></svg>Show</button>
+  </div>
   </div>
   <h2>AI CONTROL PLAN</h2>
   <div class="g" style="padding:14px">
@@ -199,10 +210,12 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
  </div>
 
 <div class="tabp" id="t-med">
-  <h2>THEME SONG</h2>
+  <div class="g grp"><h2>THEME SONG</h2>
   <div class="g media"><b><svg class="ic"><use href="#i-music"/></svg>Smart City Dawn</b><audio controls preload="none" src="theme.mp3"></audio></div>
-  <h2>SMART CITY DESCRIPTION</h2>
+  </div>
+  <div class="g grp"><h2>SMART CITY DESCRIPTION</h2>
   <div class="g media"><b><svg class="ic"><use href="#i-mic"/></svg>Smart City Description</b><audio controls preload="none" src="description.mp3"></audio></div>
+  </div>
   <h2>LAUNCH VIDEO</h2>
   <div class="g media"><b><svg class="ic"><use href="#i-video"/></svg>Launch Video<small style="margin-left:auto;color:var(--mu);font-weight:400">swipe →</small></b>
    <div class="car" id="car">
@@ -247,6 +260,10 @@ dialog table{width:100%;border-collapse:collapse;font-size:.85rem}dialog td{padd
 <button class="g mi" data-th="light"><svg class="ic"><use href="#i-sun"/></svg>Light<svg class="ic ck"><use href="#i-check"/></svg></button>
 <button class="g mi" data-th="dark"><svg class="ic"><use href="#i-moon"/></svg>Dark<svg class="ic ck"><use href="#i-check"/></svg></button>
 <button class="g mi" data-th="city"><svg class="ic"><use href="#i-image"/></svg>Smart City background<svg class="ic ck"><use href="#i-check"/></svg></button>
+<button class="pb" style="width:100%" onclick="this.closest('dialog').close()">Close</button></dialog>
+<dialog id="ins"><h3>Install this app on your device</h3>
+<p id="ih" hidden style="color:var(--mu);font-size:.82rem;line-height:1.5;margin:0 0 12px">Your browser didn't open the installer. In Chrome, tap the ⋮ menu, then <b>Install app</b> (or <b>Add to Home screen</b>). On iPhone, use Safari: <b>Share → Add to Home Screen</b>.</p>
+<button class="pb main" id="idl" style="width:100%;margin-bottom:8px"><svg class="ic"><use href="#i-dl"/></svg>Download</button>
 <button class="pb" style="width:100%" onclick="this.closest('dialog').close()">Close</button></dialog>
 <dialog id="ser"><h3>Serial monitor</h3><div id="sl"></div>
 <div style="display:flex;gap:8px;margin-top:10px"><input id="si" placeholder="Command, e.g. SL:1" autocapitalize="characters" autocomplete="off" spellcheck="false"><button class="pb" id="ss">Send</button></div>
@@ -1937,6 +1954,13 @@ $('m3c').onclick=()=>{const f=$('m3i');f.src=f.dataset.src;$('m3c').remove()};
 // code viewer
 $('cd').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('src').textContent],{type:'text/plain'}));a.download='HVM_SmartCity_ESP32.ino';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
 $('cc').onclick=()=>navigator.clipboard.writeText($('src').textContent).then(()=>toast('Code copied'),()=>toast('Copy failed'));
+// install app
+let dp;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e});
+addEventListener('appinstalled',()=>{dp=null;$('ib2').hidden=true;toast('App installed')});
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('ib2').hidden=true;
+$('ib2').onclick=()=>{$('ih').hidden=true;$('ins').showModal()};
+$('idl').onclick=async()=>{if(dp){dp.prompt();await dp.userChoice.catch(()=>{});dp=null;$('ins').close()}else $('ih').hidden=false};
 // serial monitor
 function renderSer(){const e=$('sl');e.textContent=logs.join('\n')||'Waiting for data…';e.scrollTop=e.scrollHeight}
 function serSend(c){c=(c??$('si').value).trim();if(!c)return;if(!rx&&!demo)return toast('Not connected');send(c);$('si').value=''}
@@ -1986,8 +2010,8 @@ function scene(b){
   b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');
   const w=$('wash');w.style.setProperty('--w',WASH[b.dataset.c.split(':')[1]]);w.classList.remove('go');void w.offsetWidth;w.classList.add('go');
 }
-// blinking beacons: RD = 0.4s flash then 1.5s break; GR (Eco blink) = 4s on, 2s off
-const BC={RD:[400,1500],GR:[4000,2000]};
+// blinking beacons: RD = 1s on, 2s off; GR (Eco blink) = 1s on, 1s off
+const BC={RD:[1000,2000],GR:[1000,1000]};
 function blinkStep(on,skip){
   if(!bl)return;
   if(!skip){bs=1;send(bk+':'+(on?1:0));bs=0}
